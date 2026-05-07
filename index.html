@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="김상현 — 제품과 운영 사이에서 팀이 같은 실수를 반복하지 않게 돕는 엔지니어">
+  <title>김상현 — 안녕하세요</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Kalam:wght@400&family=Lora:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header" id="top">
+    <div class="site-header__inner">
+      <a class="site-logo" href="#top">김상현</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" id="nav-toggle">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="visually-hidden">메뉴 열기</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="주요">
+        <ul class="site-nav__list" id="nav-toc">
+          <li><a href="#top">맨 위</a></li>
+          <li><a href="#about">소개</a></li>
+          <li><a href="#strengths">무엇을 가져올까</a></li>
+          <li><a href="#craft">일하는 방식</a></li>
+          <li><a href="#together">함께 일할 때</a></li>
+          <li><a href="#faq">짧은 Q&amp;A</a></li>
+          <li><a href="#closing">마치며</a></li>
+        </ul>
+        <a href="introduce.md" class="btn btn--outline btn--sm site-nav__raw">긴 글 (md)</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="목차">
+      <p class="sidebar__label">목차</p>
+      <nav class="toc" id="toc-desktop" aria-label="페이지 목차">
+        <ul>
+          <li><a href="#about">소개</a></li>
+          <li><a href="#strengths">무엇을 가져올까</a></li>
+          <li><a href="#focus">관심 영역</a></li>
+          <li><a href="#craft">일하는 방식</a></li>
+          <li><a href="#together">함께 일할 때</a></li>
+          <li><a href="#faq">짧은 Q&amp;A</a></li>
+          <li><a href="#closing">마치며</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main id="main" class="main">
+      <section class="hero hero--cream" aria-labelledby="hero-title">
+        <p class="hero__script" aria-hidden="true">Nice to meet you</p>
+        <h1 id="hero-title" class="hero__title">김상현입니다</h1>
+        <p class="hero__lead">
+          소프트웨어를 <strong>문제를 줄이는 도구</strong>로 보고, 팀의 결정이 시간이 지나도 버틸 수 있게 만드는 일에 에너지를 씁니다.
+          새로 만난 동료분께—저라는 사람이 어떤 동료인지 빠르게 감 잡으실 수 있도록 짧게 정리했습니다.
+        </p>
+        <div class="hero__actions">
+          <a href="#about" class="btn btn--primary">저를 조금 알아가기</a>
+          <a href="introduce.md" class="btn btn--outline">원문 메모 (md)</a>
+        </div>
+      </section>
+
+      <section class="feature-band" aria-labelledby="feature-band-title">
+        <div class="feature-band__inner">
+          <div class="feature-band__text">
+            <h2 id="feature-band-title" class="feature-band__heading">팀에 전하고 싶은 한 가지</h2>
+            <p class="feature-band__body">
+              화려한 말보다 <strong>함께 일했을 때 안심이 되는 사람</strong>이 되고 싶습니다.
+              약속은 작게 잡고 지키고, 막힐 때는 빨리 소리 내고, 정리는 문서와 기록으로 남깁니다.
+            </p>
+            <div class="feature-band__cta">
+              <a href="#strengths" class="btn btn--on-dark-fill">무엇을 가져올까</a>
+              <a href="introduce.md" class="btn btn--on-dark-outline">더 긴 버전 보기</a>
+            </div>
+          </div>
+          <div class="feature-band__accent" aria-hidden="true">
+            <div class="feature-band__card">
+              <span class="feature-band__pill">키워드</span>
+              <p class="feature-band__card-text">신뢰성 · 기록 · 점진적 개선 · 트레이드오프 대화</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="content-zone content-zone--ceramic">
+        <div id="content" class="story-wrap">
+          <article class="story" aria-label="자기소개 본문">
+            <section class="story-section" id="about">
+              <h2 class="story-section__title">소개</h2>
+              <p class="story-section__lead">
+                컴퓨터공학을 바탕으로 스타트업과 서비스 회사를 거치며, 코드 너머의 <em>운영·배포·관측·장애 대응</em>까지 영역을 넓혀 왔습니다.
+                “기능만 만드는 사람”이 아니라, <strong>같은 사고가 두 번은 나오지 않게</strong> 만드는 쪽에 보람을 느낍니다.
+              </p>
+              <blockquote class="pull-quote">
+                팀이 같은 문제를 두 번 고생하지 않게 만든다—그게 제가 회사를 옮겨도 반복해 온 한 줄 목표입니다.
+              </blockquote>
+            </section>
+
+            <section class="story-section story-section--lift" id="strengths">
+              <h2 class="story-section__title">무엇을 가져올까</h2>
+              <p class="story-section__intro">급한 불 앞에서도 흐름을 끊지 않고, 다음 사람을 위한 길을 남기는 편입니다.</p>
+              <div class="card-grid">
+                <div class="tile">
+                  <h3 class="tile__title">현장 감각</h3>
+                  <p class="tile__text">느려짐·장애·이상 징후가 왔을 때 증상부터 분리하고, 지표와 최근 변경으로 가설을 세운 뒤 안전하게 검증합니다.</p>
+                </div>
+                <div class="tile">
+                  <h3 class="tile__title">기록과 리듬</h3>
+                  <p class="tile__text">작은 단위의 변경과 명확한 PR·런북·릴리즈 노트로 “왜 이렇게 했는지”가 남도록 합니다.</p>
+                </div>
+                <div class="tile">
+                  <h3 class="tile__title">함께 검증</h3>
+                  <p class="tile__text">리뷰를 통과 절차가 아니라 리스크 줄이기 도구로 씁니다. 모르는 건 숨기지 않고, 대안까지 같이 적는 스타일입니다.</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="story-section" id="focus">
+              <h2 class="story-section__title">관심 영역</h2>
+              <p class="story-section__intro">예시 스펙으로 정리해 둔 덕분에, 실제로는 본인 스택으로 바꿔 끼우기 좋게 써 두었습니다.</p>
+              <ul class="tag-row" aria-label="관심 키워드">
+                <li><span class="tag-pill">백엔드 · API</span></li>
+                <li><span class="tag-pill">데이터 · 성능</span></li>
+                <li><span class="tag-pill">배포 · 관측성</span></li>
+                <li><span class="tag-pill">장애 대응 · 포스트모템</span></li>
+                <li><span class="tag-pill">DX · 내부 도구</span></li>
+                <li><span class="tag-pill">온보딩 · 문화</span></li>
+              </ul>
+            </section>
+
+            <section class="story-section story-section--band-light" id="craft">
+              <h2 class="story-section__title">일하는 방식</h2>
+              <ul class="story-list">
+                <li><strong>문제부터</strong> 되묻습니다—당장의 패치인지, 반복을 끊을 설계인지 나눕니다.</li>
+                <li><strong>기술 부채</strong>는 감정이 아니라 비용·리스크·되돌림으로 우선순위를 잡고, 한 번에 갈아엎기보다 경계를 나눠 갑니다.</li>
+                <li><strong>야근</strong>은 비상이지 일상이 아니라고 봅니다. 반복되면 프로세스와 알람·런북부터 고칩니다.</li>
+                <li>새 팀원이 오면 <strong>첫 PR까지</strong> 같이 가는 온보딩을 중요하게 생각합니다.</li>
+              </ul>
+            </section>
+
+            <section class="story-section" id="together">
+              <h2 class="story-section__title">함께 일할 때</h2>
+              <p class="story-section__lead">
+                문서와 메시지에는 <strong>결론부터</strong> 쓰고, 불확실하면 불확실하다고 말합니다.
+                의견이 갈릴 때는 “맞고 틀리고”보다 <strong>무엇을 최적화할지, 제약은 무엇인지, 되돌리기 비용은 얼마나 되는지</strong>로 이야기하면 빨리 모입니다.
+              </p>
+              <p class="story-section__lead story-section__lead--soft">
+                질문해도 괜찮은 분위기, 우선순위 뒤의 “왜”가 공유되는 일—그런 팀에서 가장 잘합니다.
+              </p>
+            </section>
+
+            <section class="story-section story-section--lift" id="faq">
+              <h2 class="story-section__title">짧은 Q&amp;A</h2>
+              <dl class="faq-list">
+                <div class="faq-item">
+                  <dt>강점 한 가지만?</dt>
+                  <dd>흐름이 깨졌을 때 우선순위를 정하고, 재발 방지까지 연결하는 쪽에 강합니다.</dd>
+                </div>
+                <div class="faq-item">
+                  <dt>알아 둘 약점은?</dt>
+                  <dd>문서·설계에 정성을 쓰다 초반 속도가 느려질 때가 있어, “충분히 좋은 선”을 팀과 합의하려 합니다.</dd>
+                </div>
+                <div class="faq-item">
+                  <dt>어떤 환경이 잘 맞나요?</dt>
+                  <dd>목표가 분명하고 논의가 가능하며, 책임이 따라오는 곳입니다. 결정이 감춰지고 개인에게만 문제가 전가되는 문화는 제게 맞지 않습니다.</dd>
+                </div>
+              </dl>
+            </section>
+
+            <section class="story-section story-section--closing" id="closing">
+              <h2 class="story-section__title">마치며</h2>
+              <p class="story-section__lead">
+                커피 한잔 하면서 이야기 나누거나, 이 페이지를 보고 궁금한 점을 던져 주셔도 좋습니다.
+                저도 당신과 팀 이야기를 배우고 싶습니다.
+              </p>
+              <p class="story-footnote">
+                더 긴 버전의 각주·부록·체크리스트는 작업용으로 <a href="introduce.md">introduce.md</a>에 두었습니다. 이 사이트는 새 동료를 위한 <strong>요약본</strong>입니다.
+              </p>
+            </section>
+          </article>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__brand">김상현</p>
+      <p class="site-footer__meta">정적 페이지 · GitHub Pages에 올리기 좋게 구성했습니다.</p>
+      <p class="site-footer__meta site-footer__meta--soft">비주얼 시스템은 DESIGN.md(웜 크림·그린 토큰)를 참고했습니다.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="fab is-hidden" id="fab-top" aria-label="페이지 맨 위로 이동" title="맨 위로">
+    <svg class="fab__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M12 19V5M12 5l-6 6M12 5l6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
